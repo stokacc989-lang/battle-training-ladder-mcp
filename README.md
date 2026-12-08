@@ -29,6 +29,12 @@ python server.py            # stdio (default)
 python server.py --http     # streamable HTTP on :8000
 ```
 
+With Claude Code:
+
+```bash
+claude mcp add battle-training-ladder -- python server.py
+```
+
 ### MCP client config (stdio)
 
 ```json
